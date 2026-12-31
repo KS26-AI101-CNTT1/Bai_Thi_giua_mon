@@ -2,7 +2,7 @@
 
 - **Mã đề:** 04
 - **Họ tên:LÊ TUẤN KIỆT**
-- **Lớp:CNTT1**
+- **Lớp:HCM-KS26-CNTT1**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):Gemini**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng: https://share.google/aimode/BQYHH7fM7PJ54fEcq**
