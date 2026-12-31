@@ -7,15 +7,20 @@
 
 body {
   margin: 0;
-  /* HOAN_THIEN: font-family, color, line-height, background-color */
+  front-family: arial, Helvetica, sans-serif;
+  color: #e5e7eb;
+  line-height: 1,5;
+  background-color: #111827
 }
 
 h1 {
-  /* HOAN_THIEN */
+  color:#ffffff
+  font-size:2,5rem;
 }
 
 .main-nav a {
-  /* HOAN_THIEN */
+  color:#e5e7eb
+  tex-decoration: none;
 }
 
 /* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
@@ -42,16 +47,21 @@ logo {
 /* ===== Mục 4.5: Box Model và Position ===== */
 
 .container {
-  /* HOAN_THIEN */
+  width:92%
+  max: width 1200px;
+  margin: 0 :auto;
 }
 
 .card {
   flex-basis: 100%;
-  /* HOAN_THIEN */
+  padding: 1.25rem;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background-color: #1f2937;
 }
 
 .banner-wrap {
-  /* HOAN_THIEN */
+  position: relativeL;
 }
 
 .banner-caption {
@@ -61,36 +71,49 @@ logo {
   background-color: rgba(0, 0, 0, 0.6);
   color: #ffffff;
   font-weight: 700;
-  /* HOAN_THIEN */
+ 
 }
 
 .site-header {
   background-color: #0b0f19;
   border-bottom: 1px solid #374151;
-  /* HOAN_THIEN */
+  position: sticky;
+  top: 0;
+  z-index: 50;
 }
 
 /* ===== Mục 4.6: Flexbox ===== */
 
 .header-inner {
   padding: 0.75rem 0;
-  /* HOAN_THIEN */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
 }
 
 .main-nav ul {
-  /* HOAN_THIEN */
+  display: flex;
+  gap:1.5rem;
+  list-style:none;
+  padding: 0;
+  margin: 0;
 }
 
 .card-list {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
 }
 
 .stats {
-  /* HOAN_THIEN */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 .stat {
-  /* HOAN_THIEN */
+  flex: 1;
 }
 
 /* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
