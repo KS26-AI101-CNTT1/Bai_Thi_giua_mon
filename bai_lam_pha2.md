@@ -5,7 +5,7 @@
 - **Lớp:CNTT1**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):Gemini**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:  **
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng: https://share.google/aimode/BQYHH7fM7PJ54fEcq**
 
 ## 4.7. Responsive mobile-first
 
